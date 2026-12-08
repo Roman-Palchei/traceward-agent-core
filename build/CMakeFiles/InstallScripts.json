@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/roman/projects/traceward/Linux agent/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

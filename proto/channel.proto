@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package traceward.channel.v1;
+
+message Envelope {
+  uint64 id = 1;
+
+  oneof payload {
+    EnrollRequest enroll_request = 17;
+    EnrollResponse enroll_response = 18;
+  }
+}
+
+message EnrollRequest {
+  string token = 1;
+  string fingerprint = 2;
+  string hostname = 3;
+  string csr_pem = 4;
+}
+
+message EnrollResponse {
+  bool accepted = 1;
+  string reason = 2;
+  string client_cert_pem = 3;
+  string ca_cert_pem = 4;
+}

@@ -1,0 +1,3 @@
+/home/roman/projects/traceward/Linux agent/build/CMakeFiles/traceward-agent.dir
+/home/roman/projects/traceward/Linux agent/build/CMakeFiles/edit_cache.dir
+/home/roman/projects/traceward/Linux agent/build/CMakeFiles/rebuild_cache.dir
